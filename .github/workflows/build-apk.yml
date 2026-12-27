@@ -13,7 +13,7 @@ jobs:
 
       - name: Extract Android project
         run: |
-          unzip -o MySolarMonitor_Professional_CloudBuild_Project.zip -d extracted
+          unzip -o MySolarMonitor_Professional_Fixed.zip -d extracted
           cd extracted/MySolarMonitorAndroid
           echo "PROJECT_DIR=$PWD" >> $GITHUB_ENV
 
